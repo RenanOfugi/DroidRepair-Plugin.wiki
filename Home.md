@@ -1,1 +1,7 @@
-Welcome to the DroidRepair-Plugin wiki!
+# Bem vindos à área de documentos de DroidRepair!
+
+Aqui estão todos os documentos referentes a este projeto, idealizado e desenvolvido através do grupo de pesquisa I4Soft, na Universidade Federal de Goiás
+
+## Descrição do projeto
+
+![README do repositório](https://github.com/RenanOfugi/DroidRepair-Plugin/blob/master/README.md)
