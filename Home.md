@@ -4,4 +4,4 @@ Aqui estão todos os documentos referentes a este projeto, idealizado e desenvol
 
 ## Descrição do projeto
 
-![README do repositório](https://github.com/RenanOfugi/DroidRepair-Plugin/blob/master/README.md)
+[README do repositório](https://github.com/RenanOfugi/DroidRepair-Plugin/blob/master/README.md)
