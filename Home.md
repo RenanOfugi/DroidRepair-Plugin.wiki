@@ -1,6 +1,6 @@
 # Bem vindos à área de documentos de DroidRepair!
 
-Aqui estão todos os documentos referentes a este projeto, idealizado e desenvolvido através do grupo de pesquisa I4Soft, na Universidade Federal de Goiás
+Aqui estão todos os documentos referentes a este projeto, este idealizado e desenvolvido através do grupo de pesquisa I4Soft, na Universidade Federal de Goiás
 
 ## Descrição do projeto
 
