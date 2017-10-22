@@ -36,8 +36,8 @@ Antes de rodar o plugin na IDE desejada, todas as ferramentas de reparo que dese
 
   5. A partir desse ponto, o comportamento do plugin será de acordo com a implementação específica de cada ferramenta de reparo.
 
-    5.1. No caso do *Angelix*, deverá aparecer uma janela de input, em que é necessário inserir o restante dos argumentos necessários para executar a ferramenta.
+     5.1. No caso do *Angelix*, deverá aparecer uma janela de input, em que é necessário inserir o restante dos argumentos necessários para executar a ferramenta.
 
-    5.2. Após um tempo de execução da ferramenta de reparo, aparecerá uma janela de seleção de arquivos, para selecionar o arquivo *idea.sh* ou *studio.sh*.
+     5.2. Após um tempo de execução da ferramenta de reparo, aparecerá uma janela de seleção de arquivos, para selecionar o arquivo *idea.sh* ou *studio.sh*.
 
-    5.3. E por fim, aparecerá a janela de diff fornecida pela propria IDE comparando o código gerado pelo *Angelix* e o arquivo original defeituoso.
+     5.3. E por fim, aparecerá a janela de diff fornecida pela propria IDE comparando o código gerado pelo *Angelix* e o arquivo original defeituoso.
