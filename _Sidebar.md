@@ -1,6 +1,6 @@
 [Home](home)
 ------------
 
-* **Manual de Usuário**
+* **Documento de Usuário**
 
    * [Manual de Usuário](manual_usuario)
