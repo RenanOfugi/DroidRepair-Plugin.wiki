@@ -44,4 +44,4 @@ Antes de rodar o plugin na IDE desejada, todas as ferramentas de reparo que dese
 
 ## Ferramentas Permitidas
 
- * *Angelix*
+ * [*Angelix*](https://github.com/mechtaev/angelix)
