@@ -26,7 +26,7 @@ Antes de rodar o plugin na IDE desejada, todas as ferramentas de reparo que dese
 
 ### 3.1 Instalação do plugin
 
-No repositório, há o *.jar* do DroidRepair. Para instalá-lo, basta ir em **File > Settings > Plugin**, clicar em **Install plugin from disk...** e selecionar o *.jar* mencionado.
+No repositório, há o *.jar* do DroidRepair. Para instalá-lo, basta ir na IDE em **File > Settings > Plugin**, clicar em **Install plugin from disk...** e selecionar o *.jar* mencionado.
 
 ## 4. Explicação e Detalhamento da Execução
 
