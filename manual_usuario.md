@@ -49,3 +49,7 @@ No repositório, há o *.jar* do DroidRepair. Para instalá-lo, basta ir na IDE 
 ## Ferramentas Permitidas
 
  * [*Angelix*](https://github.com/mechtaev/angelix)
+
+## Para Desenvolvedores
+
+Caso queria contribuir no desenvolvimento e inserção de mais ferramentas suportadas por esse plugin, é necessário alguns procedimentos antecipados.
