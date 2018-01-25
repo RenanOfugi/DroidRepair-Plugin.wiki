@@ -14,7 +14,7 @@ Angelix é uma ferramenta de reparo automatizado de código orientado a teste se
 
 Para a execução do Angelix, é necessário a clonagem prévia do repositório do [angelix](https://github.com/mechtaev/angelix).
 
-**ATENÇÂO:** o Angelix poderá rodar em outras distribuições 64 bits, porém, os scripts de instalação foram testados somente do **UBUNTU 14.04**. Caso queira instalar em um sistema diferente, talvez seja necessário modificar o arquivo **Makefile** e ativar scripts.
+**ATENÇÃO:** o Angelix poderá rodar em outras distribuições 64 bits, porém, os scripts de instalação foram testados somente do **UBUNTU 14.04**. Caso queira instalar em um sistema diferente, talvez seja necessário modificar o arquivo **Makefile** e ativar scripts.
 
 Após isso, é necessário instalar as dependências:
 
