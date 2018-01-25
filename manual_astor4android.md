@@ -31,7 +31,7 @@ Após isso, é necessário possuir um AVD instalado na máquina. Para criar um A
 ./avdmanager create avd --force -n 'AVDNAME' -k 'system-images;android-26;google_apis;x86_64'
 ```
 
-**OBS:** Todas as informações desta seção foram baseadas na documentação presente no repositório do Angelix.
+**OBS:** Todas as informações desta seção foram baseadas na documentação presente no repositório do AstorWorker.
 
 ## 3. Explicação e Detalhamento da Execução
 
