@@ -59,4 +59,4 @@ sudo printf 'auth %s\nkill\n' $(sudo cat ~/.emulator_console_auth_token) | netca
 
 ## 4. Teste
 
-Para fins de teste, o autor de Astor4android possui um projeto Android inserido no repositório em **Examples/** chamado **Simple-Calculator**. Utilize-o como repositório para testar o plugin. Para testes de instrumentação, utilize `com.simplemobiletools.calculator.MainActivityTest#rootTest:com.simplemobiletools.calculator.MainActivityTest#complexTest` (Sujeito a mudanças)
+Para fins de teste, o autor de Astor4android possui um projeto Android inserido no repositório em **Examples/** chamado **BugApp2**. Utilize-o como repositório para testar o plugin. Para testes de instrumentação, utilize `com.example.root.bugapp2.ExampleInstrumentedTest#useAppContext`
